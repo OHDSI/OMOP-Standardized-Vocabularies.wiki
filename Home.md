@@ -1,4 +1,4 @@
-# Release 8-Jun-2015
+# Release 8/Jun/2015
 ## Addition: Vocabulary CIEL and mappings
 All added CIEL Concepts are non-Standard (source). Mapping to SNOMED, LOINC, CPT4 and RxNorm were added. The vocabulary is ready to be used for OpenMRS data conversion OMOP CDM.
 ## Addition: DM+D Drug Concepts to SNOMED
