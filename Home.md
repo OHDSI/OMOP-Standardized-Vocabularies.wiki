@@ -1,4 +1,4 @@
-Here we'll post vocabulary release notes. 
+Here we post vocabulary release notes. 
 
 We notify about changes that may affect ETL: domain, standard_concept status and presence of mapping changes; statistics for newly added concepts.
 
